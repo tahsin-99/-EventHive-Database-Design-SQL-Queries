@@ -89,7 +89,7 @@ Stores every booking made by an attendee for an event.
 
 ## ERD
 
-[EventHive Database ERD](PASTE_YOUR_DRAWSQL_ERD_LINK_HERE)
+[EventHive Database ERD](https://drawsql.app/teams/tahsin-sikder/diagrams/eventhive)
 
 ---
 
@@ -166,7 +166,7 @@ Finally, the results are ordered by revenue from highest to lowest, then by even
 ## Viva Video
 
 **Video submission link:**  
-[PASTE_YOUR_GOOGLE_DRIVE_OR_YOUTUBE_LINK_HERE]
+[https://drive.google.com/drive/folders/1Io0raqn1Rrkyo9iobjdYptCq_9RAYma8]
 
 Make sure the video link is publicly accessible to anyone with the link.
 
