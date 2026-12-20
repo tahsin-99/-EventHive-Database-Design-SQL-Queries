@@ -1,3 +1,9 @@
+-- EventHive· queries.sql
+-- Database: PostgreSQL
+-- Tables used: users,events,bookings .
+
+
+
 --Query 01
 
 select
