@@ -1,4 +1,4 @@
---Query 1
+--Query 01
 
 select
 b.id as booking_id,
@@ -17,7 +17,7 @@ on b.event_id=e.id
 
 order by b.id asc;
 
---Query2
+--Query 02
 
 select 
 e.id as event_id,
@@ -31,7 +31,7 @@ where not exists(
 )
 order by e.id asc;
 
---Query 3
+--Query 03
 
 select 
 e.id as event_id,
